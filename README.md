@@ -1,0 +1,1 @@
+I'm an AI automation engineer with a background in mechanical engineering and control systems. I build AI agents and data systems at work, mostly in Python, and I use this space for the projects I'm building on my own time as I work to become a better software engineer.
